@@ -34,34 +34,47 @@ body {
     max-width: 1100px;
     margin: 40px auto 0;
     padding: 30px 25px;
-    background-color: #ffffff;
+    background-color: lightgray;
     border-radius: 10px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
-}
-
-.inicio-contenido {
-    text-align: center;
-    font-weight: bold;
-    color: #222;
-    margin-bottom: 18px;
 }
 
 .contenido-principal {
     max-width: 750px;
     margin: 0 auto;
     text-align: center;
-    font-size: 1.05rem;
-    line-height: 1.6;
+    color: #444;
+}
+
+.contenido-fila {
+    display: flex;
+    align-items: center;      
+    gap: 35px;                
+}
+
+.contenido-imagen {
+    flex: 1;                  
+    text-align: center;
+}
+
+.contenido-imagen img {
+    max-width: 100%;
+    width: 400px;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.contenido-principal {
+    flex: 1;                  
+    text-align: left;         
     color: #444;
 }
 
 .contenido-principal p + p {
-    margin-top: 12px; 
-}
-
-.contenido-imagen {
-    margin-top: 25px;
-    text-align: center;
+    margin-top: 12px;
 }
 
 .contenido-imagen img {
