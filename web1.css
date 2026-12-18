@@ -7,17 +7,20 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     padding: 20px;
-    background-color: #f8f9fa;
-    color: #222;
 }
 
 .titulo-principal {
+    background-color: grey;
+    color: black;
     text-align: center;
     padding: 20px 15px;
     margin-bottom: 10px;
 }
 
 .hero {
+    flex: 1;
+    background-color: black;
+    color: white;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -27,18 +30,49 @@ body {
     padding: 30px 20px;
 }
 
-.hero-texto {
-    flex: 1;
+.contenido {
+    max-width: 1100px;
+    margin: 40px auto 0;
+    padding: 30px 25px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
 
-.hero-texto h1 {
-    font-size: 2.2rem;
-    margin-bottom: 15px;
+.inicio-contenido {
+    text-align: center;
+    font-weight: bold;
+    color: #222;
+    margin-bottom: 18px;
 }
 
-.hero-texto p {
+.contenido-principal {
+    max-width: 750px;
+    margin: 0 auto;
+    text-align: center;
     font-size: 1.05rem;
     line-height: 1.6;
     color: #444;
 }
+
+.contenido-principal p + p {
+    margin-top: 12px; 
+}
+
+.contenido-imagen {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.contenido-imagen web1 {
+    max-width: 100%;       
+    width: 450px;          
+    height: auto;          
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+
 
