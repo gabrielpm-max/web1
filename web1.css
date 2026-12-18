@@ -70,7 +70,7 @@ body {
 .contenido-principal {
     flex: 1;                  
     text-align: left;         
-    color: #444;
+    color: black;
 }
 
 .contenido-principal p + p {
@@ -85,6 +85,10 @@ body {
     display: block;
     margin: 0 auto;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.contenido-fila + .contenido-fila {
+    margin-top: 50px;
 }
 
 
