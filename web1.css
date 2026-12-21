@@ -7,6 +7,9 @@
 body {
     font-family: Arial, Helvetica, sans-serif;
     padding: 20px;
+    background-color: #f4f4f4;
+    color: #111;
+    line-height: 1.5;
 }
 
 .titulo-principal {
@@ -14,52 +17,100 @@ body {
     color: black;
     text-align: center;
     padding: 20px 15px;
-    margin-bottom: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.subtitular {
+    margin-top: 8px;
+    font-size: 1rem;
 }
 
 .hero {
-    flex: 1;
     background-color: black;
     color: white;
     display: flex;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
+    gap: 30px;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 30px 20px;
+    padding: 30px 25px;
+    border-radius: 10px;
+}
+
+.hero img {
+    width: 320px;
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.cta {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 18px;
+    background-color: #e63946;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+}
+
+.prueba-social,
+.beneficios,
+.faq,
+.cta-final {
+    max-width: 1100px;
+    margin: 25px auto 0;
+    padding: 22px 25px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.beneficios h2,
+.faq h2,
+.cta-final h2 {
+    margin-bottom: 10px;
+}
+
+.faq p + p {
+    margin-top: 8px;
+}
+
+.cta-final {
+    text-align: center;
 }
 
 .contenido {
     max-width: 1100px;
-    margin: 40px auto 0;
+    margin: 25px auto 0;
     padding: 30px 25px;
     background-color: lightgray;
     border-radius: 10px;
     box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
 }
 
-.contenido-principal {
-    max-width: 750px;
-    margin: 0 auto;
-    text-align: center;
-    color: #444;
-}
-
 .contenido-fila {
     display: flex;
-    align-items: center;      
-    gap: 35px;                
+    align-items: center;
+    gap: 35px;
+}
+
+.contenido-fila + .contenido-fila {
+    margin-top: 50px;
 }
 
 .contenido-imagen {
-    flex: 1;                  
+    flex: 1;
     text-align: center;
 }
 
 .contenido-imagen img {
     max-width: 100%;
-    width: 400px;
+    width: 420px;
     height: auto;
     border-radius: 10px;
     display: block;
@@ -68,8 +119,8 @@ body {
 }
 
 .contenido-principal {
-    flex: 1;                  
-    text-align: left;         
+    flex: 1;
+    text-align: left;
     color: black;
 }
 
@@ -77,19 +128,7 @@ body {
     margin-top: 12px;
 }
 
-.contenido-imagen img {
-    max-width: 100%;       
-    width: 450px;          
-    height: auto;          
-    border-radius: 10px;
-    display: block;
-    margin: 0 auto;
-    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-}
 
-.contenido-fila + .contenido-fila {
-    margin-top: 50px;
-}
 
 
 
